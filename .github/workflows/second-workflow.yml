@@ -4,10 +4,11 @@ jobs:
   hello-job:
     runs-on: ubuntu-latest
     steps:
-      -name: Hey Github Action 
-      run: echo "Hey this is second workflow in github action"
+      - name: "Hey Github Action"
+        run: echo "Hey this is second workflow in github action"
+
   bye-job:
     runs-on: ubuntu-latest
     steps:
-    -name: Bye Github Action
-    run: echo "Bye this is second workflow in github action"
+      - name: "Bye Github Action"
+        run: echo "Bye this is second workflow in github action"
